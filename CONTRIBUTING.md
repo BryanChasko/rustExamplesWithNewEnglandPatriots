@@ -54,13 +54,11 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- rust crate (Cargo.toml), standard checks: `cargo fmt --all` (rewrites files), `cargo test` (no repo file names these commands)
-- ci check (.woodpecker/ci.yml): `rustup component add rustfmt` (.woodpecker/ci.yml:23)
-- ci check (.woodpecker/ci.yml): `cargo fmt --all -- --check` (.woodpecker/ci.yml:24)
-- ci check (.woodpecker/ci.yml): `rustup component add clippy` (.woodpecker/ci.yml:30)
-- ci check (.woodpecker/ci.yml): `cargo clippy --lib --bins --all-features -- -D warnings` (.woodpecker/ci.yml:31)
-- ci check (.woodpecker/ci.yml): `cargo build --lib --bins --all-features --locked` (.woodpecker/ci.yml:37)
-- ci check (.woodpecker/ci.yml): `cargo test --lib --bins --all-features --locked --no-fail-fast` (.woodpecker/ci.yml:44)
+- rust crate (Cargo.toml), the usual commands: `cargo fmt --all` (rewrites files), `cargo test`
+- ci check: `cargo fmt --all -- --check` (.woodpecker/ci.yml:24)
+- ci check: `cargo clippy --lib --bins --all-features -- -D warnings` (.woodpecker/ci.yml:31)
+- ci check: `cargo build --lib --bins --all-features --locked` (.woodpecker/ci.yml:37)
+- ci check: `cargo test --lib --bins --all-features --locked --no-fail-fast` (.woodpecker/ci.yml:44)
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
